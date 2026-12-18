@@ -60,18 +60,6 @@ A function-calling agent where sums and comparisons come from **exact SQL, not f
 
 <br clear="right">
 
-### More things I built
-
-| Project | What it is |
-| --- | --- |
-| [**MAINTENIX**](https://github.com/ruanssh/MAINTENIX) | Industrial maintenance management: work orders, real-time dashboard, email notifications and PDF reports. React + NestJS + Prisma. |
-| **SAP Script Management** | Test scripts and plans for SAP projects: modules, transactions, defects, multi-client approvals, Excel export. *(private)* |
-| [**Doca Cakes**](https://docacakes.com.br) | Freelance site for a cake shop in Manaus: every cake in the gallery becomes a ready-made WhatsApp order. Astro, 100% static. |
-| [**SleepTime**](https://github.com/ruanssh/sleep-time-ios) | Passive sleep detection on iPhone, no Apple Watch: reads inactivity gaps and logs sleep to HealthKit. Swift. |
-| [**wallpaper-engine-mac**](https://github.com/ruanssh/wallpaper-engine-mac) | An open source animated wallpaper engine for macOS. Swift. |
-
-Before Conecthus I spent 3 years at **Salcomp** (intern → developer): computer vision on the production line integrated with the MES, material traceability, and the PHP/SQL systems a high-volume factory runs on.
-
 <p align="center">
   <a href="https://portifolio-ruanssh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/ruanppereira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
