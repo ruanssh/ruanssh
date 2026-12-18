@@ -72,19 +72,9 @@ A function-calling agent where sums and comparisons come from **exact SQL, not f
 
 Before Conecthus I spent 3 years at **Salcomp** (intern → developer): computer vision on the production line integrated with the MES, material traceability, and the PHP/SQL systems a high-volume factory runs on.
 
-### Stack
-
-<p align="center">
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,react,nodejs,nestjs,python,php,tailwind,astro,prisma,mysql,postgres,redis,docker,kubernetes,githubactions,linux&perline=16" alt="TypeScript, React, Node.js, NestJS, Python, PHP, Tailwind, Astro, Prisma, MySQL, PostgreSQL, Redis, Docker, Kubernetes, GitHub Actions, Linux"></a>
-</p>
-
 <p align="center">
   <a href="https://portifolio-ruanssh.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/ruanppereira/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ruanssh/ruanssh/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my GitHub contribution grid">
 </p>
 
 <sub>Most of my work lives in private repositories under client NDA.</sub>
