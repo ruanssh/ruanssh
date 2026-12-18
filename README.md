@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Ruan Pereira, Full Stack Developer in Manaus: a git push travels through tests, Docker build and deploy until it is live in production">
+  <img src="assets/hero.svg" width="100%" alt="Ruan Pereira, Full Stack Developer in Manaus: a pull request goes through tests and code review before it is deployed to production">
 </p>
 
 <p align="center">
