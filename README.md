@@ -34,7 +34,7 @@ The project became a peer-reviewed paper that I co-authored:
 
 > **Smart ESD: An IIoT and Digital Twin Cyber-Physical Framework for Real-Time Electrostatic Discharge Monitoring in Electronics Manufacturing Lines**<br>
 > *Journal of Computer Science and Technology Studies*, Vol. 8, No. 12 · Nov 2026<br>
-> [Read the paper](https://al-kindipublisher.com/index.php/jcsts/article/view/13483) · DOI [10.32996/jcsts.2026.8.21](https://doi.org/10.32996/jcsts.2026.8.21)
+> [Read the paper](https://al-kindipublisher.com/index.php/jcsts/article/view/13483) · DOI `10.32996/jcsts.2026.8.21`
 
 <br clear="right">
 
