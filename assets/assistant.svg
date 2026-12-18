@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise AI assistant</title>
+  <desc id="desc">A user asks who approves a purchase above R$ 50k. The assistant calls a tool on live data, searches the internal procedures and answers citing the exact section and page of the document.</desc>
+  <style>
+    .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .e { opacity: 0; animation-duration: 12s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .q { animation-name: q; }
+    .t1 { animation-name: t1; }
+    .t2 { animation-name: t2; }
+    .ans { animation-name: ans; }
+    .cite { animation-name: cite; }
+    .pulo { animation: pulo 1s ease-in-out infinite; }
+    .d2 { animation-delay: .15s; } .d3 { animation-delay: .3s; }
+    @keyframes q { 0%, 3% { opacity: 0; transform: translateY(8px); } 7%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes t1 { 0%, 12% { opacity: 0; transform: translateY(8px); } 16%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes t2 { 0%, 22% { opacity: 0; transform: translateY(8px); } 26%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes ans { 0%, 36% { opacity: 0; transform: translateY(8px); } 40%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes cite { 0%, 48% { opacity: 0; transform: translateY(8px); } 52%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes pulo { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-4px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .e, .pulo { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect width="480" height="340" rx="18" fill="#0D1520"/>
+  <rect x=".5" y=".5" width="479" height="339" rx="17.5" fill="none" stroke="#1F3247"/>
+
+  <text x="24" y="38" class="s" font-size="17" font-weight="800" letter-spacing="1" fill="#7DD3FC">AI ASSISTANT</text>
+  <text x="456" y="36" class="m" font-size="11" text-anchor="end" fill="#4B6A88">RAG + agents · production</text>
+
+  <!-- user question -->
+  <g class="e q">
+    <rect x="150" y="58" width="306" height="40" rx="14" fill="#1D4ED8"/>
+    <text x="166" y="83" class="s" font-size="13.5" fill="#EFF6FF">Who approves request #4821? It's R$ 62k.</text>
+  </g>
+
+  <!-- tool calls -->
+  <g class="e t1">
+    <rect x="24" y="112" width="232" height="26" rx="13" fill="#10263A" stroke="#1F4A6E"/>
+    <text x="38" y="129" class="m" font-size="11" fill="#7DD3FC">⚙ get_request(4821) → R$ 62.000</text>
+  </g>
+  <g class="e t2">
+    <rect x="24" y="146" width="252" height="26" rx="13" fill="#10263A" stroke="#1F4A6E"/>
+    <text x="38" y="163" class="m" font-size="11" fill="#7DD3FC">🔎 search_procedures("approval limit")</text>
+  </g>
+
+  <!-- answer -->
+  <g class="e ans">
+    <rect x="24" y="184" width="340" height="62" rx="14" fill="#162435" stroke="#1F3247"/>
+    <text x="40" y="208" class="s" font-size="13.5" fill="#E2E8F0">Above R$ 50k it needs the Director's approval,</text>
+    <text x="40" y="228" class="s" font-size="13.5" fill="#E2E8F0">after the Finance review. It's with Finance now.</text>
+  </g>
+
+  <g class="e cite">
+    <rect x="24" y="256" width="212" height="28" rx="8" fill="#0F2E25" stroke="#2DD4BF"/>
+    <text x="38" y="275" class="m" font-size="11.5" fill="#99F6E4">📄 PROC-PUR-014 · §4.2 · p. 7</text>
+  </g>
+
+  <text x="24" y="318" class="m" font-size="10.5" fill="#3E5873">✓ 128 automated tests · evaluation suite</text>
+  <g fill="#4B6A88">
+    <circle cx="428" cy="314" r="3.5" class="pulo"/><circle cx="440" cy="314" r="3.5" class="pulo d2"/><circle cx="452" cy="314" r="3.5" class="pulo d3"/>
+  </g>
+</svg>

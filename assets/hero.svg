@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Ruan Pereira · Full Stack Developer</title>
+  <desc id="desc">Ruan Pereira, full stack developer in Manaus, coding since 2018. A git push travels through a CI/CD pipeline: tests, Docker build and deploy light up one by one until the service is live in production.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#121D38"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1B2847" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+    .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .e { animation-duration: 10s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .type { animation-name: type; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    .pkt { animation-name: pkt; animation-timing-function: linear; }
+    .n1 { animation-name: n1; } .n2 { animation-name: n2; } .n3 { animation-name: n3; } .n4 { animation-name: n4; }
+    .ok1 { animation-name: ok1; } .ok2 { animation-name: ok2; } .ok3 { animation-name: ok3; } .ok4 { animation-name: ok4; }
+    .live { animation-name: live; }
+    .ping { animation: ping 1.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes type { 0% { clip-path: inset(0 100% 0 0); } 12%, 92% { clip-path: inset(0 0 0 0); } 97%, 100% { clip-path: inset(0 100% 0 0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pkt { 0%, 14% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 70% { transform: translateX(372px); opacity: 1; } 72%, 100% { transform: translateX(372px); opacity: 0; } }
+    @keyframes n1 { 0%, 18% { fill: #1A2540; stroke: #2B3A5E; } 21%, 92% { fill: #0F3B2E; stroke: #34D399; } 97%, 100% { fill: #1A2540; stroke: #2B3A5E; } }
+    @keyframes n2 { 0%, 35% { fill: #1A2540; stroke: #2B3A5E; } 38%, 92% { fill: #0F3B2E; stroke: #34D399; } 97%, 100% { fill: #1A2540; stroke: #2B3A5E; } }
+    @keyframes n3 { 0%, 52% { fill: #1A2540; stroke: #2B3A5E; } 55%, 92% { fill: #0F3B2E; stroke: #34D399; } 97%, 100% { fill: #1A2540; stroke: #2B3A5E; } }
+    @keyframes n4 { 0%, 69% { fill: #1A2540; stroke: #2B3A5E; } 72%, 92% { fill: #0F3B2E; stroke: #34D399; } 97%, 100% { fill: #1A2540; stroke: #2B3A5E; } }
+    @keyframes ok1 { 0%, 19% { opacity: 0; } 22%, 92% { opacity: 1; } 97%, 100% { opacity: 0; } }
+    @keyframes ok2 { 0%, 36% { opacity: 0; } 39%, 92% { opacity: 1; } 97%, 100% { opacity: 0; } }
+    @keyframes ok3 { 0%, 53% { opacity: 0; } 56%, 92% { opacity: 1; } 97%, 100% { opacity: 0; } }
+    @keyframes ok4 { 0%, 70% { opacity: 0; } 73%, 92% { opacity: 1; } 97%, 100% { opacity: 0; } }
+    @keyframes live { 0%, 74% { opacity: 0; transform: translateY(6px); } 78%, 92% { opacity: 1; transform: none; } 97%, 100% { opacity: 0; } }
+    @keyframes ping { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.6); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .e, .cur, .ping { animation: none; }
+      .pkt { opacity: 0; }
+      .n1, .n2, .n3, .n4 { fill: #0F3B2E; stroke: #34D399; }
+      .ok1, .ok2, .ok3, .ok4, .live { opacity: 1; }
+    }
+  </style>
+
+  <rect width="900" height="260" rx="20" fill="url(#bg)"/>
+  <rect width="900" height="260" rx="20" fill="url(#grid)" opacity=".55"/>
+  <rect x=".5" y=".5" width="899" height="259" rx="19.5" fill="none" stroke="#24345A"/>
+
+  <!-- left: identity -->
+  <text x="48" y="92" class="s" font-size="40" font-weight="800" fill="#F1F5FF">Ruan Pereira</text>
+  <text x="50" y="126" class="s" font-size="18" font-weight="600" fill="#7DD3FC">Full Stack Developer · Manaus, Brazil</text>
+  <text x="50" y="156" class="s" font-size="15" fill="#94A3C4">Writing code since 2018, when I was 13.</text>
+
+  <g class="m" font-size="14">
+    <rect x="48" y="186" width="330" height="34" rx="8" fill="#0A0F1C" stroke="#24345A"/>
+    <text x="62" y="208" fill="#34D399">$</text>
+    <g class="e type"><text x="78" y="208" fill="#E2E8F0">git push origin main</text></g>
+    <rect x="252" y="196" width="8" height="16" fill="#7DD3FC" class="cur"/>
+  </g>
+
+  <!-- right: pipeline -->
+  <g transform="translate(470 0)">
+    <line x1="30" y1="120" x2="402" y2="120" stroke="#2B3A5E" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="30" cy="120" r="6" fill="#7DD3FC" class="e pkt"/>
+
+    <g class="m" font-size="12" text-anchor="middle">
+      <g>
+        <circle cx="30" cy="120" r="24" stroke-width="2" class="e n1" fill="#1A2540" stroke="#2B3A5E"/>
+        <text x="30" y="125" fill="#CBD5F5" font-size="14">⎇</text>
+        <text x="30" y="166" fill="#94A3C4">commit</text>
+        <text x="48" y="104" fill="#34D399" font-size="13" class="e ok1" opacity="0">✓</text>
+      </g>
+      <g>
+        <circle cx="154" cy="120" r="24" stroke-width="2" class="e n2" fill="#1A2540" stroke="#2B3A5E"/>
+        <text x="154" y="125" fill="#CBD5F5" font-size="13">✔✔</text>
+        <text x="154" y="166" fill="#94A3C4">tests</text>
+        <text x="172" y="104" fill="#34D399" font-size="13" class="e ok2" opacity="0">✓</text>
+      </g>
+      <g>
+        <circle cx="278" cy="120" r="24" stroke-width="2" class="e n3" fill="#1A2540" stroke="#2B3A5E"/>
+        <rect x="266" y="112" width="24" height="16" rx="3" fill="none" stroke="#CBD5F5" stroke-width="1.6"/>
+        <line x1="274" y1="112" x2="274" y2="128" stroke="#CBD5F5" stroke-width="1.2"/>
+        <line x1="282" y1="112" x2="282" y2="128" stroke="#CBD5F5" stroke-width="1.2"/>
+        <text x="278" y="166" fill="#94A3C4">docker</text>
+        <text x="296" y="104" fill="#34D399" font-size="13" class="e ok3" opacity="0">✓</text>
+      </g>
+      <g>
+        <circle cx="402" cy="120" r="24" stroke-width="2" class="e n4" fill="#1A2540" stroke="#2B3A5E"/>
+        <path d="M392 126 L402 110 L412 126 Z" fill="none" stroke="#CBD5F5" stroke-width="1.6" stroke-linejoin="round"/>
+        <text x="402" y="166" fill="#94A3C4">deploy</text>
+        <text x="420" y="104" fill="#34D399" font-size="13" class="e ok4" opacity="0">✓</text>
+      </g>
+    </g>
+
+    <g class="e live" opacity="0">
+      <rect x="306" y="188" width="122" height="32" rx="16" fill="#0F3B2E" stroke="#34D399"/>
+      <circle cx="326" cy="204" r="5" fill="#34D399"/>
+      <circle cx="326" cy="204" r="5" fill="#34D399" class="ping"/>
+      <text x="340" y="209" class="m" font-size="13" fill="#A7F3D0">production</text>
+    </g>
+  </g>
+</svg>

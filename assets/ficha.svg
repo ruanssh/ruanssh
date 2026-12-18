@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Ficha do Carro</title>
+  <desc id="desc">The owner asks when the oil was last changed. The agent runs an exact SQL query over the service orders and answers with the date, mileage and the PDF it came from.</desc>
+  <style>
+    .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .e { opacity: 0; animation-duration: 12s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .q { animation-name: q; }
+    .sql { animation-name: sql; }
+    .ans { animation-name: ans; }
+    .src { animation-name: src; }
+    .doc { animation: doc 12s ease-out infinite; }
+    @keyframes q { 0%, 3% { opacity: 0; transform: translateY(8px); } 7%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes sql { 0%, 14% { opacity: 0; transform: translateY(8px); } 18%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes ans { 0%, 32% { opacity: 0; transform: translateY(8px); } 36%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes src { 0%, 44% { opacity: 0; transform: translateY(8px); } 48%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }
+    @keyframes doc { 0%, 44% { stroke: #3A2A1A; } 48%, 90% { stroke: #FB923C; } 96%, 100% { stroke: #3A2A1A; } }
+    @media (prefers-reduced-motion: reduce) {
+      .e, .doc { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect width="480" height="340" rx="18" fill="#17110B"/>
+  <rect x=".5" y=".5" width="479" height="339" rx="17.5" fill="none" stroke="#3A2A1A"/>
+
+  <text x="24" y="38" class="s" font-size="17" font-weight="800" letter-spacing="1" fill="#FDBA74">FICHA DO CARRO</text>
+  <text x="456" y="36" class="m" font-size="11" text-anchor="end" fill="#8A6A4A">fichadocarro.online</text>
+
+  <!-- stack of service orders -->
+  <g class="m" font-size="9.5" fill="#8A6A4A">
+    <rect x="372" y="70" width="84" height="104" rx="6" fill="#1F170F" stroke="#3A2A1A"/>
+    <rect x="364" y="80" width="84" height="104" rx="6" fill="#221910" stroke="#3A2A1A"/>
+    <rect x="356" y="90" width="84" height="104" rx="6" fill="#261C12" stroke="#3A2A1A" stroke-width="1.5" class="doc"/>
+    <text x="368" y="110" fill="#FDBA74">OS-3381.pdf</text>
+    <rect x="368" y="120" width="60" height="4" rx="2" fill="#3A2A1A"/>
+    <rect x="368" y="130" width="48" height="4" rx="2" fill="#3A2A1A"/>
+    <rect x="368" y="140" width="56" height="4" rx="2" fill="#3A2A1A"/>
+    <rect x="368" y="150" width="40" height="4" rx="2" fill="#3A2A1A"/>
+    <text x="398" y="214" text-anchor="middle">27 orders</text>
+  </g>
+
+  <!-- question -->
+  <g class="e q">
+    <rect x="24" y="62" width="300" height="40" rx="14" fill="#C2410C"/>
+    <text x="40" y="87" class="s" font-size="13.5" fill="#FFF7ED">When did I last change the oil?</text>
+  </g>
+
+  <!-- exact sql -->
+  <g class="e sql">
+    <rect x="24" y="114" width="300" height="50" rx="10" fill="#0F0B07" stroke="#3A2A1A"/>
+    <text x="38" y="134" class="m" font-size="11" fill="#FB923C">SELECT date, km FROM services</text>
+    <text x="38" y="152" class="m" font-size="11" fill="#FB923C">WHERE type = 'oil' ORDER BY date DESC</text>
+  </g>
+
+  <!-- answer -->
+  <g class="e ans">
+    <rect x="24" y="178" width="316" height="62" rx="14" fill="#241A11" stroke="#3A2A1A"/>
+    <text x="40" y="203" class="s" font-size="13.5" fill="#FDECD8">Aug 12, 2026 at 48,210 km.</text>
+    <text x="40" y="223" class="s" font-size="13.5" fill="#FDECD8">Next one is due around 53,000 km.</text>
+  </g>
+
+  <g class="e src">
+    <rect x="24" y="250" width="168" height="28" rx="8" fill="#2A1A0C" stroke="#FB923C"/>
+    <text x="38" y="269" class="m" font-size="11.5" fill="#FED7AA">📄 source: OS-3381.pdf</text>
+  </g>
+
+  <text x="24" y="318" class="m" font-size="10.5" fill="#6B5038">numbers from SQL, not from the model · hybrid search on Qdrant</text>
+</svg>

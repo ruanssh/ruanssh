@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Smart ESD</title>
+  <desc id="desc">Digital twin of a production line: five workstations send wrist-strap readings over LoRa every second. One operator's strap disconnects, the station turns red and an alert is raised in about 160 ms, then it reconnects.</desc>
+  <style>
+    .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .e { animation-duration: 10s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .wave { animation: wave 2s ease-out infinite; transform-box: fill-box; transform-origin: center bottom; }
+    .w2 { animation-delay: .4s; } .w3 { animation-delay: .8s; } .w4 { animation-delay: 1.2s; } .w5 { animation-delay: 1.6s; }
+    .bad { animation-name: bad; }
+    .badring { animation-name: badring; }
+    .toast { animation-name: toast; }
+    .fix { animation-name: fix; }
+    @keyframes wave { 0% { opacity: .9; transform: scale(.4); } 100% { opacity: 0; transform: scale(1.4); } }
+    @keyframes bad { 0%, 38% { fill: #22C55E; } 40%, 68% { fill: #EF4444; } 70%, 100% { fill: #22C55E; } }
+    @keyframes badring { 0%, 38% { stroke: #2A3B33; } 40%, 68% { stroke: #EF4444; } 70%, 100% { stroke: #2A3B33; } }
+    @keyframes toast { 0%, 40% { opacity: 0; transform: translateY(8px); } 43%, 68% { opacity: 1; transform: none; } 71%, 100% { opacity: 0; } }
+    @keyframes fix { 0%, 71% { opacity: 0; transform: translateY(8px); } 74%, 94% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .e, .wave { animation: none; }
+      .toast, .fix { opacity: 0; }
+    }
+  </style>
+
+  <rect width="480" height="340" rx="18" fill="#0E1512"/>
+  <rect x=".5" y=".5" width="479" height="339" rx="17.5" fill="none" stroke="#22332B"/>
+
+  <text x="24" y="38" class="s" font-size="17" font-weight="800" letter-spacing="1" fill="#86EFAC">SMART ESD</text>
+  <text x="456" y="36" class="m" font-size="11" text-anchor="end" fill="#5B7A6A">digital twin · live</text>
+
+  <!-- gateway -->
+  <g transform="translate(240 70)">
+    <rect x="-46" y="-12" width="92" height="26" rx="6" fill="#13211B" stroke="#2A3B33"/>
+    <text x="0" y="5" class="m" font-size="11" text-anchor="middle" fill="#A7C4B5">LoRa gateway</text>
+  </g>
+
+  <!-- conveyor -->
+  <rect x="24" y="212" width="432" height="14" rx="4" fill="#15201B" stroke="#22332B"/>
+  <g stroke="#22332B" stroke-width="2">
+    <line x1="40" y1="212" x2="40" y2="226"/><line x1="80" y1="212" x2="80" y2="226"/><line x1="120" y1="212" x2="120" y2="226"/>
+    <line x1="160" y1="212" x2="160" y2="226"/><line x1="200" y1="212" x2="200" y2="226"/><line x1="240" y1="212" x2="240" y2="226"/>
+    <line x1="280" y1="212" x2="280" y2="226"/><line x1="320" y1="212" x2="320" y2="226"/><line x1="360" y1="212" x2="360" y2="226"/>
+    <line x1="400" y1="212" x2="400" y2="226"/><line x1="440" y1="212" x2="440" y2="226"/>
+  </g>
+
+  <!-- stations: centers at 64, 152, 240, 328, 416 -->
+  <g class="m" font-size="10" text-anchor="middle" fill="#5B7A6A">
+    <g transform="translate(64 0)">
+      <path d="M-10 128 a14 14 0 0 1 20 0" fill="none" stroke="#4ADE80" stroke-width="2" class="wave"/>
+      <rect x="-30" y="140" width="60" height="62" rx="8" fill="#13211B" stroke="#2A3B33"/>
+      <circle cx="0" cy="162" r="10" fill="#1E3A2D"/><circle cx="0" cy="162" r="4" fill="#22C55E"/>
+      <text x="0" y="192">WS-01</text>
+    </g>
+    <g transform="translate(152 0)">
+      <path d="M-10 128 a14 14 0 0 1 20 0" fill="none" stroke="#4ADE80" stroke-width="2" class="wave w2"/>
+      <rect x="-30" y="140" width="60" height="62" rx="8" fill="#13211B" stroke="#2A3B33"/>
+      <circle cx="0" cy="162" r="10" fill="#1E3A2D"/><circle cx="0" cy="162" r="4" fill="#22C55E"/>
+      <text x="0" y="192">WS-02</text>
+    </g>
+    <g transform="translate(240 0)">
+      <path d="M-10 128 a14 14 0 0 1 20 0" fill="none" stroke="#4ADE80" stroke-width="2" class="wave w3"/>
+      <rect x="-30" y="140" width="60" height="62" rx="8" fill="#13211B" stroke-width="1.5" class="e badring" stroke="#2A3B33"/>
+      <circle cx="0" cy="162" r="10" fill="#1E3A2D"/><circle cx="0" cy="162" r="4" class="e bad" fill="#22C55E"/>
+      <text x="0" y="192">WS-03</text>
+    </g>
+    <g transform="translate(328 0)">
+      <path d="M-10 128 a14 14 0 0 1 20 0" fill="none" stroke="#4ADE80" stroke-width="2" class="wave w4"/>
+      <rect x="-30" y="140" width="60" height="62" rx="8" fill="#13211B" stroke="#2A3B33"/>
+      <circle cx="0" cy="162" r="10" fill="#1E3A2D"/><circle cx="0" cy="162" r="4" fill="#22C55E"/>
+      <text x="0" y="192">WS-04</text>
+    </g>
+    <g transform="translate(416 0)">
+      <path d="M-10 128 a14 14 0 0 1 20 0" fill="none" stroke="#4ADE80" stroke-width="2" class="wave w5"/>
+      <rect x="-30" y="140" width="60" height="62" rx="8" fill="#13211B" stroke="#2A3B33"/>
+      <circle cx="0" cy="162" r="10" fill="#1E3A2D"/><circle cx="0" cy="162" r="4" fill="#22C55E"/>
+      <text x="0" y="192">WS-05</text>
+    </g>
+  </g>
+
+  <!-- uplinks -->
+  <g stroke="#22332B" stroke-dasharray="3 5" fill="none">
+    <path d="M64 124 L200 84"/><path d="M152 124 L220 84"/><path d="M240 124 L240 84"/><path d="M328 124 L260 84"/><path d="M416 124 L280 84"/>
+  </g>
+
+  <!-- alert -->
+  <g class="e toast" opacity="0">
+    <rect x="128" y="96" width="224" height="26" rx="13" fill="#3B1212" stroke="#EF4444"/>
+    <text x="240" y="113" class="m" font-size="11" text-anchor="middle" fill="#FCA5A5">⚠ WS-03 strap open · alert in 160 ms</text>
+  </g>
+  <g class="e fix" opacity="0">
+    <rect x="152" y="96" width="176" height="26" rx="13" fill="#0F3B2E" stroke="#22C55E"/>
+    <text x="240" y="113" class="m" font-size="11" text-anchor="middle" fill="#A7F3D0">✓ WS-03 reconnected</text>
+  </g>
+
+  <!-- metrics -->
+  <g class="s" text-anchor="middle">
+    <text x="88" y="276" font-size="20" font-weight="800" fill="#F0FDF4">5% → 100%</text>
+    <text x="88" y="296" font-size="11" fill="#6B8F7C">monitoring coverage</text>
+    <text x="240" y="276" font-size="20" font-weight="800" fill="#F0FDF4">98.5%+</text>
+    <text x="240" y="296" font-size="11" fill="#6B8F7C">detection precision</text>
+    <text x="392" y="276" font-size="20" font-weight="800" fill="#F0FDF4">160 ms</text>
+    <text x="392" y="296" font-size="11" fill="#6B8F7C">telemetry latency</text>
+  </g>
+  <text x="240" y="324" class="m" font-size="10" text-anchor="middle" fill="#3F5A4C">LoRa · RFID · Python microservices · React · WebSockets</text>
+</svg>

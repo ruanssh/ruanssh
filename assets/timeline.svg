@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-labelledby="title desc">
+  <title id="title">Timeline 2018 to 2026</title>
+  <desc id="desc">2018: started coding at 13, modding AoTTG. 2021: first job as an intern. 2023: junior developer. 2025: promoted to mid-level. 2026: Smart ESD paper published.</desc>
+  <style>
+    .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    .e { animation-duration: 9s; animation-iteration-count: infinite; animation-timing-function: ease-out; }
+    .bar { animation-name: bar; }
+    .p1 { animation-name: p1; } .p2 { animation-name: p2; } .p3 { animation-name: p3; } .p4 { animation-name: p4; } .p5 { animation-name: p5; }
+    @keyframes bar { 0% { transform: scaleX(0); } 72%, 94% { transform: scaleX(1); } 100% { transform: scaleX(1); opacity: 0; } }
+    @keyframes p1 { 0%, 1% { fill: #1A2540; } 4%, 96% { fill: #FBBF24; } 100% { fill: #1A2540; } }
+    @keyframes p2 { 0%, 18% { fill: #1A2540; } 21%, 96% { fill: #7DD3FC; } 100% { fill: #1A2540; } }
+    @keyframes p3 { 0%, 36% { fill: #1A2540; } 39%, 96% { fill: #7DD3FC; } 100% { fill: #1A2540; } }
+    @keyframes p4 { 0%, 54% { fill: #1A2540; } 57%, 96% { fill: #7DD3FC; } 100% { fill: #1A2540; } }
+    @keyframes p5 { 0%, 70% { fill: #1A2540; } 73%, 96% { fill: #34D399; } 100% { fill: #1A2540; } }
+    @media (prefers-reduced-motion: reduce) {
+      .e { animation: none; }
+      .p1 { fill: #FBBF24; } .p2, .p3, .p4 { fill: #7DD3FC; } .p5 { fill: #34D399; }
+    }
+  </style>
+
+  <rect width="900" height="160" rx="18" fill="#0B1220"/>
+  <rect x=".5" y=".5" width="899" height="159" rx="17.5" fill="none" stroke="#24345A"/>
+
+  <line x1="90" y1="74" x2="810" y2="74" stroke="#1A2540" stroke-width="4" stroke-linecap="round"/>
+  <line x1="90" y1="74" x2="810" y2="74" stroke="#3B82F6" stroke-width="4" stroke-linecap="round" class="e bar" style="transform-origin: 90px 74px"/>
+
+  <g text-anchor="middle">
+    <circle cx="90" cy="74" r="9" class="e p1" fill="#1A2540" stroke="#0B1220" stroke-width="3"/>
+    <text x="90" y="46" class="m" font-size="13" font-weight="700" fill="#FBBF24">2018</text>
+    <text x="90" y="108" class="s" font-size="13" font-weight="700" fill="#F1F5FF">first line of code</text>
+    <text x="90" y="127" class="s" font-size="11.5" fill="#94A3C4">age 13 · AoTTG mods</text>
+    <circle cx="270" cy="74" r="9" class="e p2" fill="#1A2540" stroke="#0B1220" stroke-width="3"/>
+    <text x="270" y="46" class="m" font-size="13" font-weight="700" fill="#7DD3FC">2021</text>
+    <text x="270" y="108" class="s" font-size="13" font-weight="700" fill="#F1F5FF">intern</text>
+    <text x="270" y="127" class="s" font-size="11.5" fill="#94A3C4">first job in tech</text>
+    <circle cx="450" cy="74" r="9" class="e p3" fill="#1A2540" stroke="#0B1220" stroke-width="3"/>
+    <text x="450" y="46" class="m" font-size="13" font-weight="700" fill="#7DD3FC">2023</text>
+    <text x="450" y="108" class="s" font-size="13" font-weight="700" fill="#F1F5FF">junior dev</text>
+    <text x="450" y="127" class="s" font-size="11.5" fill="#94A3C4">computer vision · MES</text>
+    <circle cx="630" cy="74" r="9" class="e p4" fill="#1A2540" stroke="#0B1220" stroke-width="3"/>
+    <text x="630" y="46" class="m" font-size="13" font-weight="700" fill="#7DD3FC">2025</text>
+    <text x="630" y="108" class="s" font-size="13" font-weight="700" fill="#F1F5FF">mid-level</text>
+    <text x="630" y="127" class="s" font-size="11.5" fill="#94A3C4">AI in production</text>
+    <circle cx="810" cy="74" r="9" class="e p5" fill="#1A2540" stroke="#0B1220" stroke-width="3"/>
+    <text x="810" y="46" class="m" font-size="13" font-weight="700" fill="#34D399">2026</text>
+    <text x="810" y="108" class="s" font-size="13" font-weight="700" fill="#F1F5FF">paper published</text>
+    <text x="810" y="127" class="s" font-size="11.5" fill="#94A3C4">Smart ESD</text>
+  </g>
+</svg>
